@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Nini!</title>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+<style>
+  body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(135deg,#ffe6f0,#fff3cd);text-align:center;color:#333}
+  h1{font-size:40px;margin-top:45px;color:#d6336c}
+  p{font-size:18px;padding:0 20px;line-height:1.5}
+  .gallery{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;margin:30px 15px}
+  .gallery img{width:220px;height:300px;object-fit:cover;border-radius:20px;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+  button{background:#d6336c;color:#fff;border:none;padding:15px 28px;font-size:18px;border-radius:30px;cursor:pointer;margin:10px 0 30px}
+  #note{display:none;background:#fff;max-width:520px;margin:0 auto 40px;padding:25px;border-radius:20px;box-shadow:0 8px 20px rgba(0,0,0,.15);line-height:1.7;text-align:left}
+  #note h2{text-align:center;color:#d6336c}
+</style>
+</head>
+<body>
+
+<h1>🎂 Happy Birthday, Nini! 🎂</h1>
+<p>23/12 - your special day ✨<br>Wishing you a year full of happiness, success, and lots of cake.</p>
+
+<div class="gallery">
+  <img src="photo1.jpg">
+  <img src="photo2.jpg">
+  <img src="photo3.jpg">
+  <img src="photo4.jpg">
+</div>
+
+<button onclick="openNote()">A message for you 💌</button>
+
+<div id="note">
+  <h2>I'm Really Sorry</h2>
+  <p>I'm sorry darling I couldn't celebrate your birthday the way you expected.</p>
+  <p>I know you had hopes for today, and I feel bad that I disappointed you and made you angry on your special day. That was never what I wanted.</p>
+  <p>You deserved to feel celebrated today. I hope this small surprise makes you smile a little, and I hope we can talk properly when you're ready.</p>
+  <p style="text-align:center"><b>Happy Birthday once again, babbyyy 🎉</b></p>
+</div>
+
+<script>
+confetti({particleCount:180,spread:100,origin:{y:0.6}});
+function openNote(){
+  document.getElementById('note').style.display='block';
+  confetti({particleCount:140,spread:85,origin:{y:0.7}});
+  window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
